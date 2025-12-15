@@ -1,0 +1,12 @@
+{
+  "p123": {
+    "title": "Camisa Azul - Tamanho M",
+    "message": "Camisa Azul (Tamanho M)\nPreço: R$79,90\nDescrição: 100% algodão. Para comprar, responda aqui ou clique no botão abaixo.",
+    "seller_username": "seu_usuario_vendedor"
+  },
+  "p124": {
+    "title": "Tênis Esportivo - 42",
+    "message": "Tênis Esportivo (42)\nPreço: R$199,90\nTem disponível nas cores preto e branco. Responda aqui para negociar.",
+    "seller_username": "seu_usuario_vendedor"
+  }
+}
